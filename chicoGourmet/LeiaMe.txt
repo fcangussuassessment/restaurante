@@ -1,0 +1,124 @@
+ 
+=============================================================================
+
+
+Restaurante Chico Gourmet
+
+contato : 31 9924-8431
+          31 99831-1562 whatsapp
+
+Endereco: Rua nove, 265, Chacara Cotia, Contagem Mg
+
+
+FAZER: 	  
+Menu, Galeria, Historia, Contato , Instagran, 
+
+Localização
+
+
+Google Maps incorporado
+Rodapé
+
+
+Instagram
+WhatsApp
+Horários
+
+
+
+
+Referencia:
+01) apenas com fotos 
+https://juniper-demo.squarespace.com/
+
+02) com video
+https://attica.com.au/menu
+-Retirar o menu Reservations, Gifts, Attica Digest.
+- Manter:  Menu , Contato
+
+
+
+
+===================================================
+
+Para a demonstração ao dono, não tem problema: a licença do Unsplash permite uso gratuito, inclusive comercial. 
+Ainda assim, recomendo:
+
+Avisar o dono que fotos e textos são só ilustrativos.
+Antes de publicar de verdade, trocar tudo pelas fotos reais da cozinha e dos pratos, 
+e pela história real do restaurante. Usar fotos de outro lugar como se fossem do Chico Gourmet 
+enganaria os clientes.
+ E pessoas identificáveis em fotos de banco nem sempre autorizaram aparecer em propaganda de terceiros.
+
+Quando chegarem as fotos e a história verdadeira, me mande que eu substituo nos dois sites.
+
+
+=======================
+ 
+	
+26-11-2026
+		
+menu Historia: manter o que  esta escrito e acrescentar em ambos (estatico e dinamico):
+	Desde 2024
+	Tradição do Norte de minas tempero caseiro
+	Restaurante familia
+	
+=======================================================================================
+ 
+* 29-211-2027: 
+com perfil de web master designer vamos continuar a criacao de ambos os sites - Vamos criar a versao v6 a partir da versao v5 anterior de ambos os sites :
+
+Dinamico: 
+C:\GitHub\restaurante\chicoGourmet\dinamico\v5
+
+Estatico: 
+C:\GitHub\restaurante\chicoGourmet\estatico\v5
+
+Em ambos sites:	
+01-Retirar o incone "wa.me" e a referencia para https://wa.me/5531992488431.
+02-Alterar o contato de instagram para "jfrancisco_67"
+03-Retirar a foto do Chico na area  "Galeria" pois ja encontra o rosto dele em pontos. 
+Percebi que so existe no C:\GitHub\restaurante\chicoGourmet\estatico
+04-Menu: o item "Comentários"  (Avaliações do Google) -> Na descricao "O que dizem por aí" mantenha esta fonte,
+mas bem ao lado com fonte menor (ecolha uma fonte que combine e de tamanho menor) coloque  (Em construcao) - valide 
+se vale a pena colocar "Em construcao" antes de colocar, pois a questao que se trata de um produto pago 
+e ainda nao conversei com dono do restaurante se ele vai aderir a esta parte. 
+
+05- Considere as fotos novas que obtive e coloque em  "C:\GitHub\restaurante\chicoGourmet\fotos\fotosNovasDez2026".
+Penso ser interessante colocar estas fotos tambem - avalie o site ja pronto primeiramente e veja se vale a pena
+substituir alguma ou apenas acrescentar as novas. Um ponto interessante , estava faltando  a foto da cacahaca
+para colocar no site - trata-se da foto vidroCachaca.jpeg (importante colocar em  /restaurante/chicoGourmet/estatico menu bebidas - >cachaca 
+colocar conforme foi feito no menu porcoes. Fazer o mesmo de acordo com as fotos novas e antigas para o menu "pratos do dia" e "saladas").
+
+Fazer o mesmo para as fotos de /restaurante/chicoGourmet/dinamico  do "menu" -> itens de menu: 
+"Pratos do dia", "Porções", "Saladas" e "Bebidas" -> em especial em "Arroz, feijão, macarrão e ovo frito" a foto está errada
+pois se trata de foto de batata palha e nao condiz com texto.
+
+Excute as alteracoes , teste no navegador e no app de celular, ajuste o que for preciso para nao ter quebra de pagina. 
+
+Uma questao interessante: eu perguntei antes se vale a pena colocar um contador de acesso ao site , vc me disse que se trata de um item obsoleto nao usual, mas eu gostaria de saber quantos visitantes acessaram a pagina - conseque colocar algo bem discreto so pra eu ver mesmo (com site pronto vou retirar este recurso).
+
+Caso lhe apareca uma novidade especial para colocar no site , me informe para discutirmos. Quero site que impressione o dono do restaurante e os visitantes. 
+
+
+04-PERGUNTAR O Chico"
+		C) Menu: o item "Comentários"  (Avaliações do Google) -> Esta apenas como exemplo.
+		Opcoes: 
+			OPCAO 01)
+		 
+			Sem configuração: a seção mostra uma prévia vazia. Os botões "Ver todas no Google" e "Deixar minha avaliação" já levam para a busca do restaurante no Google Maps.
+			Com configuração: para mostrar as avaliações reais, preencha PLACE_ID e API_KEY no bloco GOOGLE no começo do script (as instruções estão no próprio código). Aí o site mostra a nota, o total de avaliações e até 5 comentários, que é o limite que o Google entrega.
+			Atenção: o restaurante precisa ter um perfil no Google para isso funcionar. A chave usa a Places API, que é cobrada por uso no Google Cloud.
+
+			OPCAO 02)
+			Retirar do site.
+			
+			
+			
+=============================================
+
+Novidades para discutirmos:
+
+Perfil gratuito no Google (Google Meu Negócio): é o pré-requisito para as avaliações e faz o restaurante aparecer no Google Maps. Talvez convença o Chico mais do que a parte paga.
+QR code no balcão: um QR code levando ao site, com "Avalie a gente".
+Faixa "Hoje no buffet": o Chico atualizaria pelo celular, por uma planilha simples, sem mexer no código.

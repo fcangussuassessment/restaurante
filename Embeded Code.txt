@@ -1,0 +1,56 @@
+
+
+
+versao v1: https://chico-restaurante-v1.netlify.app
+
+versao v2: https://chico-restaurante-v2.netlify.app
+
+
+
+
+
+=================================================================================
+ENDERECO CURTO NO GOOGLE MAPS?
+https://maps.app.goo.gl/gHCt2xo1g5yNtT3DA
+
+
+Embeded Code
+<!-- Elfsight Google Reviews | Untitled Google Reviews -->
+<script src="https://elfsightcdn.com/platform.js" async></script>
+<div class="elfsight-app-7eb8ea01-42b6-44af-822c-0f062df75775" data-elfsight-app-lazy></div>
+
+
+
+Comida gostosa, farta e com preço justo. O atendimento é excelente: o Chico e a família recebem todos muito bem! Ambiente acolhedor, recomendo!
+Fernando Cangussu
+
+Place ID Finder :
+https://developers.google.com/maps/documentation/javascript/examples/places-placeid-finder
+Restaurante do Chico Contagem R. Nove, 265 - Chácara Cotia, Contagem - MG, 32183-020
+Place ID: ChIJ__8L_pGTpgARqJ-jbA49EOg
+
+===========================================================================
+01) PESQUISA POR NOME NAO ENCONTRA "Restaurante do Chico"
+
+ONDE:
+https://developers.google.com/maps/documentation/javascript/examples/places-placeid-finder
+
+-> Digite no nome no campo da lupa: Restaurante do Chico
+
+o "Restaurante do Chico" ainda não tem perfil no Google (Perfil da Empresa / Google Meu Negócio)
+
+
+
+PARA OS COMENTARIOS DO GOOGLE NO SITE: 
+ Criar o Perfil da Empresa no Google (GRATUITO), em business.google.com
+
+Cadastrar nome, endereço, telefone, horário e categoria (Restaurante).
+	O Google confirma por vídeo, ligação ou carta, conforme o caso.
+	Depois de verificado, o restaurante aparece no Maps, recebe avaliações 
+	e passa a ter um "Place ID" próprio.
+
+"Place ID"  é um numero identificador no Google do seu restaurante. 
+-> Preciso deste numero para colocar no site.
+ 
+
+
