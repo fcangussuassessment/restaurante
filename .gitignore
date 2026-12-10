@@ -1,0 +1,7 @@
+# Ignora as versões intermediárias
+chicoGourmet/
+
+# Arquivos comuns de sistema/editor (opcional, mas recomendado)
+.DS_Store
+Thumbs.db
+.vscode/
